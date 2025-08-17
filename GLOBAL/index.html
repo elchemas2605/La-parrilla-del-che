@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA PARRILLA DEL CHE</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-png.png">
+
+</head>
+<body>
+    <header class="navbar">
+        <nav>
+            <div class="navbar-left">
+                <img class="rest-pic" src="img/logo.jpg">
+                <span class="rest-name">
+                    La parrilla del che
+                </span>
+            </div>
+            <div class="navbar-container">
+                <button class="menu-toggle" onClick="toggleMenu">
+                    <div class="burguer"></div>
+                </button>
+                <ul>
+                    <li role="none"><a role="menuitem" href="#Presentacion">Presentacion</a></li>
+                    <li role="none"><a role="menuitem" href="#Habilidades">Habilidades</a></li>
+                    <li role="none"><a role="menuitem" href="#Platillos">Platillos</a></li>
+                </ul>
+                <a href="contacto.html">
+                    <button class="contact">Contactanos</button>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="Presentacion" class="Presentacion">
+            <div>
+                <h1>Bienvenido a <span class="highlight">La parrilla del che</span></h1>
+                <p>
+                    La parrilla del che nace como un sueño que un joven tenia desde
+                    niño, ese sueño que era montar un restaurante con su comida favorita
+                    y aparte dando a conocer el talento y la sazon con la que contaba.
+                    Asi que desde 2022 empezo esta humilde parrilla la cual ha sido
+                    considerada una de las mejores de la ciudad ganando estrella michelin.
+                </p>
+                <div class="hero-image">
+                    <img src="img/logo-png.png"/>
+                </div>
+            </div>
+        </section>
+        <section id="Habilidades" class="Habilidades">
+            <div class="habilidades-container">
+                <div class="textblock">
+                    <h2>¿Porque escojernos?</h2>
+                    <p>
+                        La parrilla del che se encarga de endulzarte el paladar
+                        con sus magnificas parrilladas con carne verificada y de calidad
+                        premium, tambien se puede disfrutar de su Mixologia con expertos
+                        en esa area.
+                    </p>
+                </div>
+                <div class="cards">
+                    <div class="card">
+                        <div class="icon">🍸</div>
+                        <h3>Mixologia</h3>
+                        <p>Mixologia variada y con ingredientes 100% naturales traidos de granja.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🍽</div>
+                        <h3>Parrillada</h3>
+                        <p>Carne calidad premium y de diferentes precios y peso.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🍰</div>
+                        <h3>Postres</h3>
+                        <p>Postres variados limpiabocas para un buen aliento despues de comer.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Platillos" class="Platillos">
+            <h2>Nuestros Platillos</h2>
+            <div class="platillos-container">
+                <article class="platillo-card">
+                    <img src="img/parrillada.jpg">
+                    <h3>Parrillada</h3>
+                    <p>Selección de cortes de res y cerdo a la parrilla, acompañados de guarniciones frescas.</p>
+                    <a href="parilladas.html">Ver más</a>
+                </article>
+                <article class="platillo-card">
+                    <img src="img/mixologia.jpg">
+                    <h3>Mixologia</h3>
+                    <p>Mezcla de vegetales frescos con aderezo especial de la casa.</p>
+                    <a href="mixologia.html">Ver más</a>
+                </article>
+                <article class="platillo-card">
+                    <img src="img/postres.jpg">
+                    <h3>Postres</h3>
+                    <p>Un toque dulce para cerrar con broche de oro, preparado con ingredientes naturales.</p>
+                    <a href="postres.html">Ver más</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2>Contactanos</h2>
+        <p>Teléfono: +52 33 1234 5678</p>
+        <p>Email: contacto@laparrilladelche.com</p>
+        <div class="d-flex justify-content-center gap-4 fs-3">
+            <a href="https://www.facebook.com" target="_blank" class="text-white">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" class="text-white">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com" target="_blank" class="text-white">
+                <i class="bi bi-tiktok"></i>
+            </a>
+        </div>
+        <p>&copy; 2025 La Parrilla del Che. Todos los derechos reservados.</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
